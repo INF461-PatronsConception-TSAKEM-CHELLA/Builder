@@ -1,0 +1,19 @@
+package modifie;
+
+public class Directeur {
+    public Pizza construirePizzaReine() {
+        MonteurPizza pizzaReine = new MonteurPizzaReine();
+        return pizzaReine.getPizza();
+    }
+
+    public Pizza construirePizzaPiquante() {
+        MonteurPizza pizzaPiquante = new MonteurPizzaPiquante();
+        return pizzaPiquante.getPizza();
+    }
+
+    // Ajout de la construction du 3e type de pizza
+    public Pizza construirePizzaVegetarienne() {
+        MonteurPizza pizzaVeg = new MonteurPizzaVegetarienne();
+        return pizzaVeg.getPizza();
+    }
+}
